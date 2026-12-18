@@ -7,9 +7,9 @@ body:
   type: text
   content: |-
     {
-      "title": "Updated Song",
-      "artist": "Example Artist",
-      "genre": "Rock",
-      "durationSec": 220
+      "title": "Dynasty",
+      "artist": "Madk1d & Villain",
+      "genre": "Hip-hop",
+      "durationSec": 210
     }
 order: 6000

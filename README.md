@@ -25,7 +25,7 @@ The API listens on http://localhost:3000 by default. Set PORT to use another por
 | Method | Path | Purpose |
 |---|---|---|
 | GET | / | API information |
-| GET | /api/songs?artist=Michael%20Jackson | List songs; optional exact, case-insensitive artist filter |
+| GET | /api/songs?artist=Nirvana | List songs; optional exact, case-insensitive artist filter |
 | GET | /api/songs/:id | Get one song |
 | POST | /api/songs | Create a song |
 | PUT | /api/songs/:id | Replace a song (all fields required) |
@@ -37,11 +37,11 @@ Examples use curl. In Windows PowerShell, use curl.exe if curl is mapped to anot
 ```bash
 curl http://localhost:3000/
 curl http://localhost:3000/api/songs
-curl "http://localhost:3000/api/songs?artist=Michael%20Jackson"
+curl "http://localhost:3000/api/songs?artist=Nirvana"
 curl http://localhost:3000/api/songs/SONG_ID
-curl -X POST http://localhost:3000/api/songs -H "Content-Type: application/json" -d '{"title":"Example Song","artist":"Example Artist","genre":"Pop","durationSec":210}'
-curl -X PUT http://localhost:3000/api/songs/SONG_ID -H "Content-Type: application/json" -d '{"title":"Updated Song","artist":"Example Artist","genre":"Rock","durationSec":220}'
-curl -X PATCH http://localhost:3000/api/songs/SONG_ID -H "Content-Type: application/json" -d '{"genre":"Jazz"}'
+curl -X POST http://localhost:3000/api/songs -H "Content-Type: application/json" -d '{"title":"Asphalt 8","artist":"Macan","genre":"Hip-hop","durationSec":210}'
+curl -X PUT http://localhost:3000/api/songs/SONG_ID -H "Content-Type: application/json" -d '{"title":"Dynasty","artist":"Macan","genre":"Hip-hop","durationSec":220}'
+curl -X PATCH http://localhost:3000/api/songs/SONG_ID -H "Content-Type: application/json" -d '{"genre":"Hip-hop"}'
 curl -X DELETE http://localhost:3000/api/songs/SONG_ID
 ```
 

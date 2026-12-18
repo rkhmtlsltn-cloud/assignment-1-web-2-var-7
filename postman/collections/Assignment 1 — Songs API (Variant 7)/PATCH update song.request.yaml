@@ -7,6 +7,6 @@ body:
   type: text
   content: |-
     {
-      "genre": "Jazz"
+      "genre": "Hip-hop"
     }
 order: 7000

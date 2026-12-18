@@ -7,9 +7,9 @@ body:
   type: text
   content: |-
     {
-      "title": "Example Song",
-      "artist": "Example Artist",
-      "genre": "Pop",
-      "durationSec": 210
+      "title": "Asphalt 8",
+      "artist": "Macan",
+      "genre": "Hip-hop",
+      "durationSec": 184
     }
 order: 5000
