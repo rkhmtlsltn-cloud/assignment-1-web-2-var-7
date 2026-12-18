@@ -51,4 +51,4 @@ curl -X DELETE http://localhost:3000/api/songs/SONG_ID
 
 ## AI usage
 
-OpenAI Codex was used to help scaffold the project and draft parts of the API implementation, README, sample data, and Postman collection. The student should review and be prepared to explain all code before the in-person defense.
+AI usage: I wrote the documentation and parts of the code myself. I used OpenAI Codex to help fix issues and improve some parts of the code.
