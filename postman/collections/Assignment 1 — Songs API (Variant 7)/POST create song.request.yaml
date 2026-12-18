@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{baseUrl}}/api/songs"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "title": "Example Song",
+      "artist": "Example Artist",
+      "genre": "Pop",
+      "durationSec": 210
+    }
+order: 5000

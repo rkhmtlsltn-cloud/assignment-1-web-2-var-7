@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{baseUrl}}/api/songs/not-a-real-id"
+method: GET
+order: 11000

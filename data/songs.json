@@ -1,0 +1,47 @@
+[
+  {
+    "id": "7a4c1f20-9b63-4e85-a210-6c3d8f5b1e90",
+    "title": "Asphalt 8",
+    "artist": "Macan",
+    "genre": "Hip-hop",
+    "durationSec": 184,
+    "createdAt": "2026-12-18T08:00:00Z",
+    "updatedAt": "2026-12-18T08:00:00Z"
+  },
+  {
+    "id": "1d9e6b32-5f47-4a81-bc03-2e8f7d1a6c54",
+    "title": "Dynasty",
+    "artist": "Madk1d & Villain",
+    "genre": "Hip-hop",
+    "durationSec": 210,
+    "createdAt": "2026-12-18T08:00:00Z",
+    "updatedAt": "2026-12-18T08:00:00.000Z"
+  },
+  {
+    "id": "e3b7a905-2c61-4f8d-9a14-5b6e0c3f7281",
+    "title": "Всё идёт по плану",
+    "artist": "Егор Летов",
+    "genre": "Punk rock",
+    "durationSec": 220,
+    "createdAt": "2026-12-18T08:00:00Z",
+    "updatedAt": "2026-12-18T08:00:00Z"
+  },
+  {
+    "id": "5c2a8e41-7d93-4b06-a1f5-9e3c6b2d8047",
+    "title": "VLADIMIR PUTIN",
+    "artist": "SLAVA KPSS",
+    "genre": "Hip-hop",
+    "durationSec": 195,
+    "createdAt": "2026-12-18T08:00:00Z",
+    "updatedAt": "2026-12-18T08:00:00Z"
+  },
+  {
+    "id": "9f0d3b72-4e18-4c65-8a29-1b7e5d0c6438",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "genre": "Grunge",
+    "durationSec": 301,
+    "createdAt": "2026-12-18T08:00:00Z",
+    "updatedAt": "2026-12-18T08:00:00Z"
+  }
+]

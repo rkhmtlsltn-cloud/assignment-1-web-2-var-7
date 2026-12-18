@@ -1,0 +1,153 @@
+{
+  "info": {
+    "name": "Assignment 1 — Songs API (Variant 7)",
+    "description": "Songs API endpoints plus required error cases.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "songId",
+      "value": "replace-with-song-id"
+    }
+  ],
+  "item": [
+    {
+      "name": "GET API info",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/"
+      }
+    },
+    {
+      "name": "GET all songs",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/songs"
+      }
+    },
+    {
+      "name": "GET filter by artist",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/songs?artist=Michael%20Jackson"
+      }
+    },
+    {
+      "name": "GET one song",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/songs/{{songId}}"
+      }
+    },
+    {
+      "name": "POST create song",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Example Song\",\n  \"artist\": \"Example Artist\",\n  \"genre\": \"Pop\",\n  \"durationSec\": 210\n}"
+        },
+        "url": "{{baseUrl}}/api/songs"
+      }
+    },
+    {
+      "name": "PUT replace song",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Updated Song\",\n  \"artist\": \"Example Artist\",\n  \"genre\": \"Rock\",\n  \"durationSec\": 220\n}"
+        },
+        "url": "{{baseUrl}}/api/songs/{{songId}}"
+      }
+    },
+    {
+      "name": "PATCH update song",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"genre\": \"Jazz\"\n}"
+        },
+        "url": "{{baseUrl}}/api/songs/{{songId}}"
+      }
+    },
+    {
+      "name": "DELETE song",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/songs/{{songId}}"
+      }
+    },
+    {
+      "name": "Error — invalid JSON",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{invalid json"
+        },
+        "url": "{{baseUrl}}/api/songs"
+      }
+    },
+    {
+      "name": "Error — validation",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"\",\n  \"artist\": \"\",\n  \"durationSec\": -1\n}"
+        },
+        "url": "{{baseUrl}}/api/songs"
+      }
+    },
+    {
+      "name": "Error — record not found",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/songs/not-a-real-id"
+      }
+    },
+    {
+      "name": "Error — unsupported method",
+      "request": {
+        "method": "OPTIONS",
+        "url": "{{baseUrl}}/api/songs"
+      }
+    }
+  ]
+}

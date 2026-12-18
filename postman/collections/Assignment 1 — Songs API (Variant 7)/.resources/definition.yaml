@@ -1,0 +1,5 @@
+$kind: collection
+description: Songs API endpoints plus required error cases.
+variables:
+  baseUrl: http://localhost:3000
+  songId: replace-with-song-id
