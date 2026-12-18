@@ -33,7 +33,7 @@
       "name": "GET filter by artist",
       "request": {
         "method": "GET",
-        "url": "{{baseUrl}}/api/songs?artist=Michael%20Jackson"
+        "url": "{{baseUrl}}/api/songs?artist=Nirvana"
       }
     },
     {

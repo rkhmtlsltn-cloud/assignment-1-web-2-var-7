@@ -1,6 +1,7 @@
 $kind: http-request
-url: "{{baseUrl}}/api/songs?artist=Michael%20Jackson"
+url: "{{baseUrl}}/api/songs?artist=Nirvana"
 method: GET
 queryParams:
-  artist: Michael%20Jackson
+  artist: Nirvana
 order: 3000
+
