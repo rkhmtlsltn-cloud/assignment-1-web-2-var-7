@@ -4,4 +4,3 @@ method: GET
 queryParams:
   artist: Nirvana
 order: 3000
-

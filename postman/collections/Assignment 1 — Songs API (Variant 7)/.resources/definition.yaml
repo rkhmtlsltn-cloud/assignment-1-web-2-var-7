@@ -2,4 +2,4 @@ $kind: collection
 description: Songs API endpoints plus required error cases.
 variables:
   baseUrl: http://localhost:3000
-  songId: replace-with-song-id
+  songId: 1d9e6b32-5f47-4a81-bc03-2e8f7d1a6c54
